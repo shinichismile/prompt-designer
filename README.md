@@ -69,6 +69,11 @@ prompt-designer/
 
 無料で自由に使えます（仕事利用・改造・無料再配布OK、クレジット不要）。販売だけ禁止。詳細は [LICENSE.md](LICENSE.md)。
 
+## 更新履歴
+
+- **v0.5.0**（2026-07-05）: 実戦テストを反映した大改修。コンサル型ヒアリング（用途別台本・SNSはペルソナから）／ミニ設計図で合意してから生成／設計ノート（history.md）で使うほど育つ／世界の人気フレームワーク（Fabric・LangGPT・DSPy・公式Prompt Improver）の型を翻案
+- v0.1.0（2026-07-04）: 初版公開
+
 ## 作者
 
 M.Shin（[@macchi_macchi](https://www.threads.net/@macchi_macchi)）
